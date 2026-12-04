@@ -1,0 +1,12 @@
+# Dữ liệu của khoá học: KHÔNG đẩy lên GitHub công khai khi chưa được phép
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+# Model và output sinh ra khi chạy
+models/*.joblib
+outputs/*.csv
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
